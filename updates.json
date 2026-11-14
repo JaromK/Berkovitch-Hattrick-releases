@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "hattrick-wage-percent@local": {
+      "updates": [
+        {
+          "version": "1.40.0",
+          "update_link": "https://raw.githubusercontent.com/JaromK/Berkovitch-Hattrick-releases/main/xpi/berkovitch-hattrick-1.40.0.xpi"
+        }
+      ]
+    }
+  }
+}
