@@ -1,6 +1,6 @@
 # Berkovitch Hattrick add-on (Firefox)
 
-**Install:** open [berkovitch-hattrick-1.43.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.43.0.xpi) (version 1.43.0) in Firefox:
+**Install:** open [berkovitch-hattrick-1.44.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.44.0.xpi) (version 1.44.0) in Firefox:
 click the link, then open the downloaded file, or drag it into a Firefox window. Firefox asks
 whether to add it.
 
