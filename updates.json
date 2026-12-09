@@ -25,6 +25,10 @@
         {
           "version": "1.45.0",
           "update_link": "https://raw.githubusercontent.com/JaromK/Berkovitch-Hattrick-releases/main/xpi/berkovitch-hattrick-1.45.0.xpi"
+        },
+        {
+          "version": "1.45.1",
+          "update_link": "https://raw.githubusercontent.com/JaromK/Berkovitch-Hattrick-releases/main/xpi/berkovitch-hattrick-1.45.1.xpi"
         }
       ]
     }
