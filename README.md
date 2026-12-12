@@ -1,6 +1,6 @@
 # Berkovitch Hattrick add-on (Firefox)
 
-**Install:** open [berkovitch-hattrick-1.48.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.48.0.xpi) (version 1.48.0) in Firefox:
+**Install:** open [berkovitch-hattrick-1.49.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.49.0.xpi) (version 1.49.0) in Firefox:
 click the link, then open the downloaded file, or drag it into a Firefox window. Firefox asks
 whether to add it.
 
@@ -24,10 +24,10 @@ box or badge; Hattrick's own pages work as before. Hover most numbers for an exp
 ### Your Players page
 
 - **Training:** weeks until each player's next level-up in the skill you train (Hattrick's own estimate).
-- **Stamina (est.):** his stamina inside the level Hattrick shows, e.g. `7.4` = solid, a bit above the
-  middle. `today` means it includes this week's training: it comes from Hattrick's own forecast for your
-  next match, so it appears for players in the lineup of a match orders page you have opened. Other
-  players show the value from their latest match.
+- **Stamina:** next to Hattrick's stamina bar, his stamina inside that level, e.g. `7.4 today` = solid, a bit
+  above the middle (hover for details). `today` means it includes this week's training: it comes from
+  Hattrick's own forecast for your next match, so it appears for players in the lineup of a match orders
+  page you have opened. Other players show the value from their latest match, e.g. `8.1`.
 
 ### Match orders (before a match)
 
@@ -35,7 +35,8 @@ box or badge; Hattrick's own pages work as before. Hover most numbers for an exp
   [HT Prediction Lab](https://htpredictionlab.com/), [DHTH](https://www.dhth.net/) and
   [xflygame](https://xflygame.com/httool/en/match-odds-calculator.html) — using your predicted ratings
   against the opponent's ratings in the match you pick under "Opponent's previous matches". Press
-  **Simulate** (or **Simulate all**); **Open ↗** opens that site with everything filled in. HatStats,
+  **Simulate** (or **Simulate all**) — a simulator you switch on keeps running after lineup changes until
+  you leave the match orders page; **Open ↗** opens that site with everything filled in. HatStats,
   LoddarStats and a ratings table are at the top; details are under "Notes".
 - **End of the page – Ratings late in the match & substitutions** (open the Review tab once first):
   - your ratings at kick-off and at 60'–85', as players get tired;
