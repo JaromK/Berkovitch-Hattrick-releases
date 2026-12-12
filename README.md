@@ -1,6 +1,6 @@
 # Berkovitch Hattrick add-on (Firefox)
 
-**Install:** open [berkovitch-hattrick-1.49.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.49.0.xpi) (version 1.49.0) in Firefox:
+**Install:** open [berkovitch-hattrick-1.50.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.50.0.xpi) (version 1.50.0) in Firefox:
 click the link, then open the downloaded file, or drag it into a Firefox window. Firefox asks
 whether to add it.
 
@@ -29,6 +29,10 @@ box or badge; Hattrick's own pages work as before. Hover most numbers for an exp
   Hattrick's own forecast for your next match, so it appears for players in the lineup of a match orders
   page you have opened. Other players show the value from their latest match, e.g. `8.1`.
 
+- **Download with the add-on values:** in Hattrick's players table ("Show table"), next to **Download as
+  CSV**, a second link downloads the same table plus the wage %, the next level-up and the stamina. It opens
+  in Excel.
+
 ### Match orders (before a match)
 
 - **Review tab – Simulations:** one box with three free match simulators —
@@ -50,8 +54,8 @@ box or badge; Hattrick's own pages work as before. Hover most numbers for an exp
 
 - **Simulations with the actual ratings:** the same three simulators with the ratings both teams really
   had — a free stand-in for Hattrick's paid Match Replay. Press **Simulate** or **Simulate all**.
-- **Stars every 10 minutes:** both teams' total stars at 10', 20' … 90' and the difference, with each
-  player's stars under "Per player" (hover for his stamina at that minute). Takes 10–20 seconds to appear.
+- **Stars every 10 minutes** (your own team's matches): both teams' total stars at 10', 20' … 90' and the
+  difference. Takes 10–20 seconds to appear.
 
 ### Staff page
 
