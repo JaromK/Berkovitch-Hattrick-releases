@@ -1,11 +1,20 @@
-# Berkovitch Hattrick add-on (Firefox)
+# Berkovitch Hattrick add-on (Firefox, Chrome, Edge)
 
-**Install:** open [berkovitch-hattrick-1.50.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.50.0.xpi) (version 1.50.0) in Firefox:
+**Firefox:** open [berkovitch-hattrick-1.51.0.xpi](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/xpi/berkovitch-hattrick-1.51.0.xpi) (version 1.51.0) in Firefox:
 click the link, then open the downloaded file, or drag it into a Firefox window. Firefox asks
-whether to add it.
+whether to add it. Updates install automatically (Firefox checks about once a day; to check now:
+about:addons → gear → Check for Updates).
 
-Updates install automatically (Firefox checks about once a day; to check now: about:addons →
-gear → Check for Updates).
+**Chrome or Edge** (installed by hand, no store):
+1. Download [berkovitch-hattrick-chrome.zip](https://github.com/JaromK/Berkovitch-Hattrick-releases/raw/main/chrome/berkovitch-hattrick-chrome.zip) (version 1.51.0) and unzip it
+   into a folder you keep (e.g. a folder "Berkovitch Hattrick" in Documents).
+2. Open `chrome://extensions` (Edge: `edge://extensions`), turn on **Developer mode**, click
+   **Load unpacked** and pick that folder.
+3. Updates: when a new version is out, Hattrick pages show a notice. Download the zip again, unzip it
+   over the same folder, then click the reload button on the add-on in `chrome://extensions`.
+
+In Chrome and Edge the add-on's background work (reading match reports, simulating) runs in a small
+minimized window that closes by itself.
 
 ## What it does
 
@@ -92,7 +101,9 @@ On the Seasonal and Youth Finance Reports, **All seasons total** adds up every s
 
 WageWizard (wage formula); HT Prediction Lab, DHTH and xflygame (simulators); Foxtrick (HatStats,
 LoddarStats, player contribution table); the Team Spirit Predictor engine (ts-predictor.vercel.app);
-the HattrickWiki "Stamina and age" table (study by Schum); Hattrick Youthclub (scout comment phrases).
+the HattrickWiki "Stamina and age" table (study by Schum); Hattrick Youthclub (scout comment phrases);
+the Chrome / Edge copy includes Mozilla's [webextension-polyfill](https://github.com/mozilla/webextension-polyfill)
+(MPL 2.0).
 
 Energy and player strength formulas from [Stamin.IA!](https://lizardopoli.altervista.org/staminia/) by
 Geremia Taglialatela ([source](https://github.com/tagliala/StaminIA)), used under its BSD licence:
