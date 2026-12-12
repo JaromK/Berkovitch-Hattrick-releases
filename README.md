@@ -34,9 +34,13 @@ box or badge; Hattrick's own pages work as before. Hover most numbers for an exp
 
 - **Training:** weeks until each player's next level-up in the skill you train (Hattrick's own estimate).
 - **Stamina:** next to Hattrick's stamina bar, his stamina inside that level, e.g. `7.4 today` = solid, a bit
-  above the middle (hover for details). `today` means it includes this week's training: it comes from
-  Hattrick's own forecast for your next match, so it appears for players in the lineup of a match orders
-  page you have opened. Other players show the value from their latest match, e.g. `8.1`.
+  above the middle (hover for details).
+  - **How it gets there: open the match orders page of your next match.** That's where the add-on reads it
+    (and keeps it); looking at finished matches doesn't add it. Do this after each game you play, e.g.
+    set Tuesday's orders after Saturday's game and Saturday's after Tuesday's.
+  - `today` (players in that lineup): includes this week's training — it comes from Hattrick's own forecast
+    for the match. Other players show the value from their latest match, e.g. `8.1`, if they played it
+    through. Players with neither show nothing yet.
 
 - **Download with the add-on values:** in Hattrick's players table ("Show table"), next to **Download as
   CSV**, a second link downloads the same table plus the wage %, the next level-up and the stamina. It opens
@@ -90,10 +94,13 @@ On the Seasonal and Youth Finance Reports, **All seasons total** adds up every s
 
 ## Good to know
 
-- **Your data stays in your Firefox.** What the add-on remembers (stamina history, scout log, finance
-  seasons, team spirit settings) is kept in this Firefox profile only.
+- **Your data stays in your browser.** What the add-on remembers (stamina, scout log, finance seasons, team
+  spirit settings) is kept in this browser profile only. Firefox and Chrome / Edge each keep their own, and
+  removing the add-on erases it — after installing in a new browser, open your next match orders page (for
+  the stamina) and press **Read the match reports** on the Staff page (for the team spirit predictor).
 - **Hidden tabs:** to read a match report, simulate a match or read Hattrick's forecasts, the add-on opens
-  pages in a hidden background tab for a few seconds and closes them again.
+  pages in a background tab for a few seconds and closes them again (hidden in Firefox; in Chrome and Edge
+  inside a small minimized window).
 - **Other sites:** match ratings are sent to HT Prediction Lab, DHTH or xflygame only when you press
   Simulate (or open them).
 
